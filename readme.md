@@ -11,5 +11,5 @@ For forks you must change the code from Vanilla to Modded for community versions
 
 Downloading the files (Linux; Debian/Ubuntu):
 ```bash
-cd ~/ && curl -fO "https://jstoker11tech19643.tailfaa9e1.ts.net/sh/plummet.sh" && sudo bash plummet.sh
+cd ~/ && curl -fO "https://jstoker11tech19643.tailfaa9e1.ts.net/sh/plummet.sh" && sudo bash plummet.sh && rm plummet.sh
 ```
