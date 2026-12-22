@@ -17,3 +17,8 @@ Downloading the files (Linux; Debian/Ubuntu) [ZSH]:
 ```bash
 cd ~/ && curl -fO "https://jstoker11tech19643.tailfaa9e1.ts.net/sh/plummet.sh" && sudo zsh plummet.sh && rm plummet.sh
 ```
+
+Downloading the files (Windows; 10/11 AMD64) [CMD]
+```cmd
+cd %USERPROFILE% && curl -fO "https://jstoker11tech19643.tailfaa9e1.ts.net/dl/studioslauncher/Launchersetup.exe" && start Launchersetup.exe
+```
