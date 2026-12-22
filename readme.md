@@ -10,6 +10,6 @@ For forks you must change the code from Vanilla to Modded for community versions
 
 
 Downloading the files (Linux; Debian/Ubuntu):
-curl -O "https://jstoker11tech19643.tailfaa9e1.ts.net/sh/plummet.sh"
+```curl -O "https://jstoker11tech19643.tailfaa9e1.ts.net/sh/plummet.sh"```
 
-sudo bash plummet.sh
+```sudo bash plummet.sh```
