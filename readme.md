@@ -9,7 +9,11 @@ For forks you must change the code from Vanilla to Modded for community versions
 
 
 
-Downloading the files (Linux; Debian/Ubuntu):
+Downloading the files (Linux; Debian/Ubuntu) [BASH]:
 ```bash
 cd ~/ && curl -fO "https://jstoker11tech19643.tailfaa9e1.ts.net/sh/plummet.sh" && sudo bash plummet.sh && rm plummet.sh
+```
+Downloading the files (Linux; Debian/Ubuntu) [ZSH]:
+```bash
+cd ~/ && curl -fO "https://jstoker11tech19643.tailfaa9e1.ts.net/sh/plummet.sh" && sudo zsh plummet.sh && rm plummet.sh
 ```
